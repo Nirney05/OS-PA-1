@@ -1,12 +1,3 @@
-# =====================================================================
-# boot/Makefile (optional)
-# =====================================================================
-# Assembles boot.asm into a flat 512-byte raw binary boot sector.
-# Requires nasm (sudo apt install nasm).
-#
-# To actually run/test it (requires qemu):
-#   qemu-system-i386 -drive format=raw,file=../bin/boot.bin
-# =====================================================================
 
 ASM = nasm
 ASMFLAGS = -f bin
