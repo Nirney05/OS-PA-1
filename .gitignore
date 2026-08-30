@@ -1,0 +1,3 @@
+bin/launch
+bin/lib_simpleloader.so
+test/factorial
